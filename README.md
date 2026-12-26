@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HEADER -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=38&duration=2500&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=NH%C3%80+C%C3%81I+JET+JET;T%C3%80I+X%E1%BB%86U+VIP;X%E1%BB%82+V%C3%80NG+-+N%E1%BB%94+H%E1%BB%A6" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=38&duration=2500&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=NH%C3%80+C%C3%81I+THỊ+XÃ;T%C3%80I+X%E1%BB%86U+VIP;X%E1%BB%82+V%C3%80NG+-+N%E1%BB%94+H%E1%BB%A6" alt="Typing SVG" />
 
 <br>
 
